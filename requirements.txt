@@ -1,0 +1,6 @@
+pymongo
+pandas
+sqlalchemist
+mysql-connector-python==9.1.0
+SQLAlchemy==2.0.36
+azure-storage-file-datalake
